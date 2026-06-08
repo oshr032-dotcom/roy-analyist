@@ -1,0 +1,5 @@
+venvRoy/
+__pycache__/
+*.pyc
+script.py
+log.txt

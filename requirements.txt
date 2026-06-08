@@ -1,0 +1,6 @@
+torch
+transformers
+pandas
+faiss-cpu
+prompt-toolkit
+tqdm
